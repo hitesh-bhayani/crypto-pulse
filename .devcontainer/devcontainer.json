@@ -1,0 +1,14 @@
+{
+  "name": "Crypto Pulse",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:24",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "esbenp.prettier-vscode",
+        "bradlc.vscode-tailwindcss",
+        "dbaeumer.vscode-eslint"
+      ]
+    }
+  },
+  "postCreateCommand": "pnpm install && pnpm add -g gh pnpm"
+}
