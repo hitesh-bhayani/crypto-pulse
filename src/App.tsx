@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { TrendingUp, TrendingDown, RefreshCw, Activity, DollarSign } from 'lucide-react'
+import { TrendingUp, TrendingDown, RefreshCw, Activity } from 'lucide-react'
 
 interface CryptoData {
   id: string
