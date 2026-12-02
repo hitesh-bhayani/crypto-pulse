@@ -2,6 +2,8 @@
 
 A high-performance real-time cryptocurrency dashboard built in 30 minutes as part of a daily frontend challenge.
 
+![crypto-pulse screenshot](docs/screenshot.png)
+
 ## ✨ Features
 - **Live Data:** Real-time price tracking using the CoinGecko API.
 - **Dynamic UI:** Automatic price change indicators (green/red) with glowing aesthetic effects.
@@ -29,3 +31,7 @@ This project was built from scratch—including scaffolding, API integration, st
 
 ---
 Built with ❤️ by [hitesh-bhayani](https://github.com/hitesh-bhayani)
+
+## License
+
+MIT. See [LICENSE](LICENSE).
